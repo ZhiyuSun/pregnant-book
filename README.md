@@ -51,6 +51,7 @@
 - [常见说法核实表](docs/myths.md)
 
 **上海办事**
+- [公立还是私立：怎么选分娩医院](docs/shanghai/choose-hospital.md)
 - [建小卡、建大卡](docs/shanghai/register.md)
 - [费用、假期与补贴](docs/shanghai/money-leave.md)
 

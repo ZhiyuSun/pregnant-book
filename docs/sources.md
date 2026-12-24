@@ -135,3 +135,15 @@
 
 <a id="s26"></a>**S26** 上海“出生一件事”办理说明，澎湃新闻，2025 年 7 月 30 日。只读摘录。
 [链接](https://m.thepaper.cn/newsDetail_forward_31253039)
+
+<a id="s43"></a>**S43** 澎湃新闻，上海生育医疗费用“无自付”热点问题答疑，2026 年 11 月 26 日。读过页面。
+[链接](https://www.thepaper.cn/newsDetail_forward_34567745)
+
+<a id="s44"></a>**S44** 上海市危重孕产妇会诊抢救中心对口辖区分工（2024 年 9 月 1 日起实施），上海市政府网站。只读摘录。
+[链接](https://www.shanghai.gov.cn/gwk/search/content/0cc64a90442c4c699c5e42111455e607)
+
+<a id="s45"></a>**S45** 上海和睦家医院官网，顺产套餐页面。只读摘录；页面没有标日期，仅作价格举例，不是推荐。
+[链接](https://life.ufh.com.cn/shuob/phnormal-delivery-customized-package.php)
+
+<a id="s46"></a>**S46** 国际和平妇幼保健院产科信息汇总，搜狐自媒体，2025 年底。只读摘录；不是医院官方信息，仅作价格举例。
+[链接](https://www.sohu.com/a/969248576_122389027)

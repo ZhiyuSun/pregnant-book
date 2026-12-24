@@ -47,6 +47,7 @@ GROUPS = [
         ("docs/start/weeks.md", "孕周怎么算"),
     ]),
     ("上海办事", [
+        ("docs/shanghai/choose-hospital.md", "公立还是私立"),
         ("docs/shanghai/register.md", "建小卡和大卡"),
         ("docs/shanghai/money-leave.md", "费用、假期与补贴"),
     ]),
@@ -106,10 +107,10 @@ LATER = [
 ]
 EARLY_LINKS = {
     4: [("该吃什么", "early-eat"), ("用药与疫苗", "early-medicine-vaccine")],
-    5: [("建小卡和大卡", "shanghai-register"), ("日常注意事项", "early-daily-life")],
+    5: [("公立还是私立", "shanghai-choose-hospital"), ("日常注意事项", "early-daily-life")],
     8: [("建小卡和大卡", "shanghai-register"), ("孕吐怎么办", "early-nausea")],
     9: [("孕吐怎么办", "early-nausea"), ("首次产检提问清单", "templates-questions-first-visit")],
-    10: [("建小卡和大卡", "shanghai-register"), ("产检全表", "checkups")],
+    10: [("公立还是私立", "shanghai-choose-hospital"), ("建小卡和大卡", "shanghai-register")],
     11: [("产检全表", "checkups")],
     12: [("筛查有什么区别", "checkups")],
     13: [("产检全表", "checkups"), ("孕中期", "middle-README")],

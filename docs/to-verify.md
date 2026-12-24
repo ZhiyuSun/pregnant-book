@@ -13,6 +13,7 @@
 - [ ] 女职工孕期劳动保护 → [费用、假期与补贴](shanghai/money-leave.md)
 - [ ] 无创 DNA、羊穿是否在上海 42 项之内 → [费用、假期与补贴](shanghai/money-leave.md)
 - [ ] 建大卡之前的检查怎么报销 → [费用、假期与补贴](shanghai/money-leave.md)
+- [ ] 在私立或非定点医院分娩，住院费和生育津贴怎么算 → [公立还是私立](shanghai/choose-hospital.md)
 - [ ] 孕期使用破伤风免疫球蛋白的具体规定 → [用药与疫苗](early/medicine-vaccine.md)
 
 ## 定期复查
