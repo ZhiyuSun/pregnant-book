@@ -1,0 +1,8 @@
+# 个人健康记录，永远不要提交
+private/
+
+# 系统与缓存
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
