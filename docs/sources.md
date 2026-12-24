@@ -50,6 +50,54 @@
 <a id="s24"></a>**S24** 产前检查，好大夫在线。只读摘录。
 [链接](https://www.haodf.com/citiao/jiancha-chanqianjiancha/jieshao.html)
 
+<a id="s27"></a>**S27** 重庆市第五人民医院药师谈 0.4 毫克与 5 毫克叶酸片，华龙网，2024 年 4 月 20 日。只读摘录。
+[链接](https://news.cqnews.net/1/detail/1230989797265186816/h5/content_1230989797265186816.html)
+
+<a id="s28"></a>**S28** 叶酸片用药说明，丁香医生。只读摘录。
+[链接](https://dxy.com/drug/10053/detail)
+
+<a id="s29"></a>**S29** 国家疾控局、国家卫生健康委，《狂犬病暴露预防处置工作规范（2023 年版）》，中新网全文。读过页面。
+[链接](https://www.chinanews.com.cn/gn/2023/09-16/10078939.shtml)
+
+<a id="s30"></a>**S30** 世界卫生组织，破伤风实况报道（中文版）。只读摘录。
+[链接](https://who.int/zh/news-room/fact-sheets/detail/tetanus)
+
+<a id="s31"></a>**S31** 澳大利亚新南威尔士州卫生部，李斯特菌病（中文版），2025 年 12 月更新。读过页面。
+[链接](https://www.health.nsw.gov.au/Infectious/factsheets/Pages/listeriosis-translations/chinese-simplified.aspx)
+
+<a id="s32"></a>**S32** 美国 CDC，About Alcohol Use During Pregnancy。只读摘录。
+[链接](https://www.cdc.gov/alcohol-pregnancy/about/)
+
+<a id="s33"></a>**S33** American Family Physician，Safety of Radiographic Imaging During Pregnancy，1999 年。只读摘录；原文单位是 rad，按 1 rad = 10 毫戈瑞换算。
+[链接](https://www.aafp.org/pubs/afp/issues/1999/0401/p1813.html)
+
+<a id="s34"></a>**S34** 北美放射学会（RSNA），孕期影像检查安全声明。只读摘录。
+[PDF](https://www.rsna.org/uploadedFiles/RSNA/Content/Role_based_pages/Media/RSNA-Imaging-During-Pregnancy-Statement.pdf)
+
+<a id="s35"></a>**S35** Cochrane，Bed rest during pregnancy for preventing miscarriage。只读摘录。只纳入两项试验、84 人，证据有限。
+[链接](https://www.cochrane.org/evidence/CD003576_bed-rest-during-pregnancy-preventing-miscarriage)
+
+<a id="s36"></a>**S36** McCall 等，“Therapeutic” Bed Rest in Pregnancy，Obstetrics and Gynecology，2013 年。读过页面（高校网站转存的全文）。
+[链接](https://doi.org/10.1097/AOG.0b013e318293f12f)
+
+<a id="s37"></a>**S37** 深圳市罗湖区卫生健康局，读懂胎动，2026 年 9 月。读过页面。
+[链接](https://www.sz.gov.cn/ztfw/ylws/wyw_183957/ywzsk_184570/content/post_12994138.html)
+
+<a id="s38"></a>**S38** Tommy's 胎动资料（中文版），英国 NHS 医院发布，2026 年 1 月审阅。读过页面。
+[PDF](https://www.walsallhealthcare.nhs.uk/wp-content/uploads/2026/07/Reduced-Fetal-Movement-Simplified-Chinese.pdf)
+
+<a id="s39"></a>**S39** 加拿大魁北克公共卫生研究所（INSPQ），什么时候去医院。读过页面。国内医院的要求可能更早，以建卡医院交代为准。
+[链接](https://www.inspq.qc.ca/en/tiny-tot/delivery/start-labour/when-should-i-go-hospital-or-birthing-centre)
+
+<a id="s40"></a>**S40** 儿童维生素 D 补充，澎湃号，引用 2022 年实践指南和 2024 年专家共识。只读摘录。
+[链接](https://m.thepaper.cn/newsDetail_forward_34172441)
+
+<a id="s41"></a>**S41** 上海市政府网站发布的婴幼儿营养喂养文件。只读摘录。
+[PDF](https://shanghai.gov.cn/cmsres/ea/ea4f403df606431ebf7c727dc927f199/0ab6f390a2f617b0ed38efffb43f9cc7.pdf)
+
+<a id="s42"></a>**S42** 李斯特菌科普，澎湃号，2025 年 4 月 10 日。只读摘录。
+[链接](https://www.thepaper.cn/newsDetail_forward_30611955)
+
 ## 上海办事与政策
 
 <a id="s14"></a>**S14** 上海“一网通办”，孕产妇健康手册。只读摘录。
