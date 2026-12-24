@@ -2,13 +2,15 @@
 """把整本手册生成一个独立的 HTML 文件，下载后可离线打开。
 
 用法：
-    pip install markdown-it-py beautifulsoup4
+    pip install markdown-it-py beautifulsoup4 fonttools brotli
     python3 tools/build_html.py            # 生成 孕期手册.html
     python3 tools/build_html.py 输出路径
 
 正文只在 Markdown 里改，改完重新运行这个脚本即可。
 """
 
+import base64
+import io
 import json
 import re
 import sys
@@ -16,6 +18,8 @@ from pathlib import Path
 from urllib.parse import unquote
 
 from bs4 import BeautifulSoup
+from fontTools import subset
+from fontTools.ttLib import TTFont
 from markdown_it import MarkdownIt
 
 from timeline import WINDOWS
@@ -68,7 +72,11 @@ GROUPS = [
     ]),
 ]
 
-EARLY = "early-README"
+# 每组章节的配色（对应 template.html 里的 c-xxx），以及章节页眉里月亮的圆缺
+COLORS = dict(zip([g for g, _ in GROUPS], ["early", "later", "all", "city", "info", "form", "info"]))
+MOONS = {"middle-README": .5, "late-README": .8, "birth-README": 1, "postpartum-README": 1}
+FONT = ROOT / "tools/fonts/LXGWMarkerGothic.woff2"
+
 # 孕 14 周以后的每周提示，内容取自各阶段概览。孕 4 到 13 周从 docs/early/README.md 的表格读取。
 LATER = [
     dict(**{"from": 14, "to": 17}, todo="问医生补钙用量；中期唐筛最好在 16 到 18 周做，无创 DNA 在 22 周 + 6 天前做；去约大排畸",
@@ -137,6 +145,7 @@ def preprocess(path, text):
             "就能看到每项检查对应的日期。日期只存在你的浏览器里，不会上传。\n",
             text, flags=re.S)
     text = re.sub(r"\n## 接着读\n.*", "\n", text, flags=re.S)
+    text = re.sub(r"\n## 待补充\n.*", "\n", text, flags=re.S)  # 写给维护者的清单，读者不需要
     text = re.sub(r"\n> 填好的记录请存在 `private/` 目录，不要提交到公开仓库。\n", "\n", text)
     return text.replace("，不要提交到公开仓库", "").replace("填好的不要提交到公开仓库。", "") \
                .replace("不要提交到公开仓库。", "")
@@ -236,13 +245,44 @@ def convert(path, pid):
             a.decompose()
 
     h1 = soup.find("h1")
-    title = h1.get_text()
+    title = h1.get_text().strip()
+    h1.decompose()
     h2s = soup.find_all("h2")
+    toc = ""
     if len(h2s) >= 4:
         items = "".join(f'<li><a href="#{h["id"]}">{h.get_text()}</a></li>' for h in h2s)
-        toc = BeautifulSoup(f'<details class="toc" open><summary>本页内容</summary><ul>{items}</ul></details>', "html.parser")
-        h1.insert_after(toc)
-    return soup, title, anchors, len(h2s) >= 4
+        toc = f'<details class="toc" open><summary>本页内容</summary><ul>{items}</ul></details>'
+    return soup, title, anchors, toc
+
+
+def split_title(title):
+    """长标题拆成主标题和一行说明，页眉更清爽。"""
+    m = re.match(r"(.{3,}?)（(.+)）(?:· (.+))?$", title) or re.match(r"(.{3,}?)：(.+)$", title)
+    if m:
+        return m[1], "，".join(x for x in m.groups()[1:] if x)
+    m = re.match(r"(.+?) · (.+)$", title)
+    return (m[1], m[2]) if m else (title, "")
+
+
+def moon(f):
+    """月相：f 是被照亮的比例，0 到 1。"""
+    rx = round(abs(1 - 2 * f) * 100, 1)
+    return f"M0-100A100 100 0 0 1 0 100A{rx} 100 0 0 {int(f > .5)} 0-100Z"
+
+
+def title_font(chars):
+    """只把标题用到的字嵌进网页，文件不会太大。"""
+    font = TTFont(FONT)
+    missing = sorted(c for c in chars if ord(c) not in font.getBestCmap() and not c.isspace())
+    if missing:
+        print("标题字体缺字，会改用系统字体：" + "".join(missing))
+    opt = subset.Options(flavor="woff2", layout_features=["kern"], notdef_outline=True)
+    sub = subset.Subsetter(opt)
+    sub.populate(text="".join(chars))
+    sub.subset(font)
+    font.flavor, buf = "woff2", io.BytesIO()
+    font.save(buf)
+    return base64.b64encode(buf.getvalue()).decode()
 
 
 def early_weeks():
@@ -273,9 +313,10 @@ def main():
     built = {pid: convert(f, pid) for f, _, pid in PAGES}
     anchors = {pid: b[2] for pid, b in built.items()}
 
+    group_of = {page_id(f): g for g, items in GROUPS for f, _ in items}
     html = []
     for i, (f, short, pid) in enumerate(PAGES):
-        soup, title, _, has_toc = built[pid]
+        soup, title, _, toc = built[pid]
         for a in soup.find_all("a", href=re.compile("::")):
             target, frag = a["href"][1:].split("::")
             a["href"] = "#" + anchors[target][frag]
@@ -284,15 +325,26 @@ def main():
             turn += f'<a href="#{PAGES[i-1][2]}"><small>上一章</small>{PAGES[i-1][1]}</a>'
         if i + 1 < len(PAGES):
             turn += f'<a href="#{PAGES[i+1][2]}"><small>下一章</small>{PAGES[i+1][1]}</a>'
-        cls = "page has-toc" if has_toc else "page"
-        html.append(f'<article class="{cls}" id="{pid}" data-title="{title}">{soup}<nav class="turn" aria-label="翻页">{turn}</nav></article>')
+        color = "danger" if pid == "start-danger-signs" else COLORS[group_of[pid]]
+        phase = MOONS.get(pid, .2 if color == "early" else None)
+        lune = "" if phase is None else (
+            '<svg class="lune" viewBox="-104 -104 208 208" aria-hidden="true"><circle r="100"/>'
+            f'<path d="{moon(phase)}"/></svg>')
+        name, note = split_title(title)
+        note = f"<p>{note}</p>" if note else ""
+        html.append(
+            f'<article class="page c-{color}" id="{pid}" data-title="{name}">'
+            f'<header class="band"><div class="wrap"><div><h1>{name}</h1>{note}</div>{lune}</div>'
+            '<svg class="hills" viewBox="0 0 1200 260" preserveAspectRatio="none" aria-hidden="true"><use href="#hills"/></svg></header>'
+            f'<div class="wrap cols{" has-toc" if toc else ""}">{toc}<div class="body">{soup}</div></div>'
+            f'<nav class="turn wrap" aria-label="翻页">{turn}</nav></article>')
 
-    def lists(tag):
-        return "".join(
-            (f"<div><{tag}>{g}</{tag}>" if tag == "h3" else f"<{tag}>{g}</{tag}>")
-            + "<ul>" + "".join(f'<li><a href="#{page_id(f)}">{t}</a></li>' for f, t in items) + "</ul>"
-            + ("</div>" if tag == "h3" else "")
-            for g, items in GROUPS)
+    def links(items):
+        return "<ul>" + "".join(f'<li><a href="#{page_id(f)}">{t}</a></li>' for f, t in items) + "</ul>"
+
+    nav = "".join(f'<details class="c-{COLORS[g]}" open><summary>{g}</summary>{links(items)}</details>'
+                  for g, items in GROUPS)
+    groups = "".join(f'<div class="c-{COLORS[g]}"><h3>{g}</h3>{links(items)}</div>' for g, items in GROUPS)
 
     weeks = early_weeks() + LATER
     covered = [w for x in weeks for w in range(x["from"], x["to"] + 1)]
@@ -304,7 +356,14 @@ def main():
     spans.sort(key=lambda s: s["a"])
     js = lambda o: json.dumps(o, ensure_ascii=False).replace("</", "<\\/")
     page = (ROOT / "tools/template.html").read_text(encoding="utf-8")
-    for key, val in {"NAV": lists("h2"), "GROUPS": lists("h3"), "PAGES": "\n".join(html),
+    # 标题字体：收集所有标题、目录组名和首页用到的字
+    shown = BeautifulSoup("\n".join(html), "html.parser")
+    chars = set("".join(h.get_text() for h in shown.find_all(["h1", "h2"])))
+    chars |= set("".join(g + "".join(t for _, t in items) for g, items in GROUPS))
+    chars |= set("".join(re.findall(r"<h[12][^>]*>(.*?)</h[12]>", page))) | set("孕周")
+    chars = {c for c in chars if "\u4e00" <= c <= "\u9fff"}  # 数字和标点用系统字体，更好认
+    for key, val in {"NAV": nav, "GROUPS": groups, "PAGES": "\n".join(html), "FONT": title_font(chars),
+                     "MOON": moon(.1),
                      "WEEKS": js(weeks), "SPANS": js(spans), "SOURCES": js(sources())}.items():
         page = page.replace("{{" + key + "}}", val)
     out.write_text(page, encoding="utf-8")
