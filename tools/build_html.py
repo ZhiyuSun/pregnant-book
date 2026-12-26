@@ -39,16 +39,35 @@ GROUPS = [
         ("docs/early/bleeding.md", "出血、腹痛和“保胎”"),
         ("docs/early/discomforts.md", "其他不适与情绪"),
     ]),
-    ("之后的阶段", [
-        ("docs/middle/README.md", "孕中期"),
-        ("docs/late/README.md", "孕晚期"),
-        ("docs/birth/README.md", "分娩"),
-        ("docs/postpartum/README.md", "产后"),
+    ("孕中期", [
+        ("docs/middle/README.md", "逐周总览"),
+        ("docs/middle/scan.md", "大排畸怎么看"),
+        ("docs/middle/gdm.md", "妊娠期糖尿病怎么吃"),
+        ("docs/middle/body.md", "运动、睡觉和不适"),
+        ("docs/middle/care-plan.md", "产后谁来帮忙"),
+    ]),
+    ("孕晚期", [
+        ("docs/late/README.md", "时间线和数胎动"),
+        ("docs/late/bag.md", "待产包"),
+        ("docs/late/problems.md", "常见问题"),
+    ]),
+    ("分娩", [
+        ("docs/birth/README.md", "产程和陪产"),
+        ("docs/birth/pain.md", "镇痛怎么选"),
+        ("docs/birth/csection.md", "剖宫产"),
+    ]),
+    ("产后", [
+        ("docs/postpartum/README.md", "妈妈的恢复"),
+        ("docs/postpartum/feeding.md", "喂养和堵奶"),
+        ("docs/postpartum/newborn.md", "新生儿照护"),
+        ("docs/postpartum/vaccines.md", "疫苗和体检"),
+        ("docs/postpartum/back-to-work.md", "返岗"),
     ]),
     ("全程通用", [
         ("docs/start/danger-signs.md", "危险信号"),
         ("docs/checkups.md", "产检全表"),
         ("docs/screening.md", "染色体筛查怎么选"),
+        ("docs/special.md", "特殊情况速查"),
         ("docs/dad/README.md", "准爸爸手册"),
         ("docs/start/weeks.md", "孕周怎么算"),
     ]),
@@ -75,45 +94,45 @@ GROUPS = [
 ]
 
 # 每组章节的配色（对应 template.html 里的 c-xxx），以及章节页眉里月亮的圆缺
-COLORS = dict(zip([g for g, _ in GROUPS], ["early", "later", "all", "city", "info", "form", "info"]))
-MOONS = {"middle-README": .5, "late-README": .8, "birth-README": 1, "postpartum-README": 1}
+COLORS = dict(zip([g for g, _ in GROUPS], ["early", "later", "late", "birth", "post", "all", "city", "info", "form", "info"]))
+MOONS = {"early": .2, "later": .5, "late": .8, "birth": 1, "post": 1}
 FONT = ROOT / "tools/fonts/LXGWMarkerGothic.woff2"
 
 # 孕 14 周以后的每周提示，内容取自各阶段概览。孕 4 到 13 周从 docs/early/README.md 的表格读取。
 LATER = [
     dict(**{"from": 14, "to": 17}, todo="问医生补钙用量；中期唐筛最好在 16 到 18 周做，无创 DNA 在 22 周 + 6 天前做；去约大排畸",
          dad="报孕妇学校；商量产后谁来照顾", feel="孕吐多半缓解，精力恢复",
-         links=[("孕中期", "middle-README"), ("染色体筛查怎么选", "screening")]),
+         links=[("染色体筛查怎么选", "screening"), ("产后谁来帮忙", "middle-care-plan")]),
     dict(**{"from": 18, "to": 19}, todo="还没做中期唐筛的，尽量在满 20 周前做；确认大排畸已约好",
          dad="留出陪做大排畸的时间", feel="可能第一次感到胎动，也有人要到 24 周",
-         links=[("孕中期", "middle-README"), ("染色体筛查怎么选", "screening")]),
+         links=[("染色体筛查怎么选", "screening"), ("运动和常见不适", "middle-body")]),
     dict(**{"from": 20, "to": 23}, todo="做大排畸，满 24 周前完成；留意头痛、眼花、突然浮肿",
          dad="陪做大排畸；看月嫂或月子中心", feel="胎动越来越明显",
-         links=[("孕中期", "middle-README"), ("危险信号", "start-danger-signs")]),
+         links=[("大排畸怎么看", "middle-scan"), ("产后谁来帮忙", "middle-care-plan")]),
     dict(**{"from": 24, "to": 24}, todo="大排畸还没做的要抓紧；糖耐可以开始约了",
          dad="陪同，带好早餐", feel="腰背可能开始酸",
-         links=[("糖耐怎么做", "checkups"), ("孕中期", "middle-README")]),
+         links=[("糖耐怎么做", "checkups"), ("大排畸怎么看", "middle-scan")]),
     dict(**{"from": 25, "to": 27}, todo="做糖耐。前三天正常吃饭，当天空腹，预留一上午",
          dad="陪同，带好早餐；问清单位陪产假怎么申请", feel="可能腿抽筋、睡不踏实",
-         links=[("糖耐怎么做", "checkups"), ("孕中期", "middle-README")]),
+         links=[("糖耐怎么做", "checkups"), ("血糖高怎么吃", "middle-gdm")]),
     dict(**{"from": 28, "to": 28}, todo="糖耐还没做的要抓紧；从现在起每天留意胎动，睡觉尽量侧卧",
          dad="一起学怎么数胎动", feel="肚子明显变重",
          links=[("怎么数胎动", "late-README"), ("产检全表", "checkups")]),
     dict(**{"from": 29, "to": 32}, todo="B 超看宝宝大小、羊水、胎位和胎盘；继续每天留意胎动",
          dad="列待产包；学换尿布、拍嗝、冲奶", feel="容易气短、烧心、起夜",
-         links=[("孕晚期", "late-README"), ("危险信号", "start-danger-signs")]),
+         links=[("待产包", "late-bag"), ("孕晚期常见问题", "late-problems")]),
     dict(**{"from": 33, "to": 34}, todo="医生可能会查肝功能和胆汁酸；聊清楚分娩方式、无痛和陪产",
          dad="白天、晚上各走一遍去医院的路线", feel="可能浮肿、睡不好",
-         links=[("待产包", "late-README"), ("产检全表", "checkups")]),
+         links=[("镇痛怎么选", "birth-pain"), ("孕晚期常见问题", "late-problems")]),
     dict(**{"from": 35, "to": 36}, todo="医生可能建议做 GBS 筛查；待产包、证件和路线在满 36 周前全部就绪",
          dad="装好安全座椅；冰箱备好能直接热的饭菜", feel="偶尔肚子发紧",
-         links=[("待产包", "late-README"), ("建册资料", "shanghai-register")]),
+         links=[("待产包", "late-bag"), ("产程和陪产", "birth-README")]),
     dict(**{"from": 37, "to": 40}, todo="每周一次胎心监护；记住见红、破水、规律宫缩各该怎么办",
          dad="手机 24 小时开机，不出差、不喝酒", feel="随时可能临产",
-         links=[("什么时候去医院", "late-README"), ("分娩", "birth-README")]),
+         links=[("什么时候去医院", "late-README"), ("产程和陪产", "birth-README")]),
     dict(**{"from": 41, "to": 41}, todo="联系医院。指南建议满 41 周住院引产，听医生安排",
          dad="带齐证件和待产包，陪她去医院", feel="",
-         links=[("分娩", "birth-README"), ("孕晚期", "late-README")]),
+         links=[("产程和陪产", "birth-README"), ("新生儿照护", "postpartum-newborn")]),
 ]
 EARLY_LINKS = {
     4: [("该吃什么", "early-eat"), ("用药与疫苗", "early-medicine-vaccine")],
@@ -185,6 +204,14 @@ def convert(path, pid):
             raise SystemExit(f"{path} 里的链接在网页版中没有对应章节：{href}")
         a["href"] = f"#{target}" + (f"::{frag}" if frag else "")
 
+    # 配图：嵌进网页，离线也能看
+    for img in soup.find_all("img"):
+        data = base64.b64encode((src.parent / unquote(img["src"])).read_bytes()).decode()
+        img["src"] = "data:image/svg+xml;base64," + data
+        fig = soup.new_tag("figure", attrs={"class": "fig"})
+        (img.parent if img.parent.name == "p" and len(img.parent.contents) == 1 else img).replace_with(fig)
+        fig.append(img)
+
     # 待核标记
     for node in soup.find_all(string=re.compile("待核(?!实)")):
         if path.endswith("to-verify.md") or node.find_parent(["h1", "h2", "h3"]):
@@ -210,7 +237,7 @@ def convert(path, pid):
 
     # 表格：手机上三列以上改成逐条排列
     for t in soup.find_all("table"):
-        labels = [th.get_text() for th in t.find_all("th")]
+        labels = ["".join(x for x in th.find_all(string=True) if not x.find_parent(class_="tbc")).strip() for th in t.find_all("th")]
         cells = [td.get_text().strip() for td in t.select("tbody td")]
         blank = sum(not c for c in cells) > len(cells) * .4
         for tr in t.select("tbody tr"):
@@ -329,7 +356,7 @@ def main():
         if i + 1 < len(PAGES):
             turn += f'<a href="#{PAGES[i+1][2]}"><small>下一章</small>{PAGES[i+1][1]}</a>'
         color = "danger" if pid == "start-danger-signs" else COLORS[group_of[pid]]
-        phase = MOONS.get(pid, .2 if color == "early" else None)
+        phase = MOONS.get(color)
         lune = "" if phase is None else (
             '<svg class="lune" viewBox="-104 -104 208 208" aria-hidden="true"><circle r="100"/>'
             f'<path d="{moon(phase)}"/></svg>')

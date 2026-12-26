@@ -1,6 +1,6 @@
 # 来源
 
-查阅日期：S1 到 S46 为 2026 年 12 月 24 日，S47 到 S70 为 2026 年 12 月 25 日至 26 日（北京时间）。
+查阅日期：S1 到 S46 为 2026 年 12 月 24 日，S47 到 S95 为 2026 年 12 月 25 日至 26 日（北京时间）。
 
 **核对程度**
 - **读过页面**：打开过页面或文件，内容由工具提取，相关数字据此整理。重要用途仍建议自己点开原文
@@ -134,6 +134,72 @@
 <a id="s58"></a>**S58** 哈佛大学医疗机构风险管理组织（CRICO），产科指南 7：孕周与预产期，2026 年版，引用美国妇产科医师学会第 700 号意见。只读摘录。
 [链接](https://www.rmf.harvard.edu/Risk-Prevention-and-Education/Guidelines-and-Algorithms-Catalog-Page/Guidelines-Algorithms/2026/OB-Guideline-Files/Guideline-7-Pregnancy-Dating-Estimated-Date-of-Delivery)
 
+<a id="s71"></a>**S71** NHS，Exercise in pregnancy。读过页面。
+[链接](https://www.nhs.uk/pregnancy/keeping-well/exercise/)
+
+<a id="s72"></a>**S72** NHS，Pre-eclampsia。读过页面。
+[链接](https://www.nhs.uk/conditions/pre-eclampsia/)
+
+<a id="s73"></a>**S73** NHS，If your baby is breech。读过页面。
+[链接](https://www.nhs.uk/pregnancy/labour-and-birth/what-happens/if-your-baby-is-breech/)
+
+<a id="s74"></a>**S74** NHS，The stages of labour and birth。读过页面。
+[链接](https://www.nhs.uk/pregnancy/labour-and-birth/what-happens/the-stages-of-labour-and-birth/)
+
+<a id="s75"></a>**S75** NHS，Pain relief in labour。读过页面。
+[链接](https://www.nhs.uk/pregnancy/labour-and-birth/what-happens/pain-relief-in-labour/)
+
+<a id="s76"></a>**S76** NHS，Caesarean section: Recovery。读过页面。
+[链接](https://www.nhs.uk/conditions/caesarean-section/recovery/)
+
+<a id="s77"></a>**S77** NHS，Newborn jaundice。读过页面。
+[链接](https://www.nhs.uk/conditions/jaundice-newborn/)
+
+<a id="s78"></a>**S78** NHS，Mastitis。读过页面。
+[链接](https://www.nhs.uk/conditions/mastitis/)
+
+<a id="s79"></a>**S79** NHS，Premature labour and birth。读过页面。
+[链接](https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/premature-labour-and-birth/)
+
+<a id="s80"></a>**S80** NHS，Gestational diabetes: Treatment。读过页面。
+[链接](https://www.nhs.uk/conditions/gestational-diabetes/treatment/)
+
+<a id="s81"></a>**S81** 国家卫生行业标准《妊娠期糖尿病患者膳食指导》，WS/T 601—2018。只读摘录。
+[PDF](https://www.nhc.gov.cn/wjw/yingyang/201805/aa6da5f40b1947cc975e30327551fae9/files/1739783529477_71826.pdf)
+
+<a id="s82"></a>**S82** 医学营养治疗在妊娠期糖尿病中的临床应用，2020 年综述。只读摘录。
+[链接](https://html.rhhz.net/dejydxxb/html/2020/12/20200242.htm)
+
+<a id="s83"></a>**S83** 北京 12320，血糖超标的孕妈怎么控糖，光明网转载，2026 年 9 月 29 日。只读摘录。
+[链接](https://m.gmw.cn/2026-09/29/content_1304569666.htm)
+
+<a id="s84"></a>**S84** 国际妇产科超声学会（ISUOG）患者信息：脉络丛囊肿，中文版。只读摘录。
+[PDF](https://www.isuog.org/asset/027DB266-6BAB-4A17-9CB1551A956A99C8)
+
+<a id="s85"></a>**S85** 国际妇产科超声学会（ISUOG）患者信息：脐带血管异常，中文版。只读摘录。
+[PDF](https://www.isuog.org/asset/39E7A76B-2641-47C1-9C45DC46A6056B55)
+
+<a id="s86"></a>**S86** 四川大学华西第二医院，胎儿心室内点状强回声科普，2019 年。只读摘录。
+[PDF](https://upload.motherchildren.com/2019/0409/20190409112544281.pdf)
+
+<a id="s87"></a>**S87** 国际妇产科超声学会（ISUOG），胎儿中枢神经系统超声检查指南，中文版。只读摘录。
+[PDF](https://www.isuog.org/asset/4E4D64F0-30A2-4C29-9497A989D5E5B9B3/)
+
+<a id="s88"></a>**S88** 国家疾控局等，《国家免疫规划疫苗儿童免疫程序及说明（2026 年版）》政策解读，光明网，2026 年 7 月 7 日。读过页面；页面里没有完整的程序表。
+[链接](https://m.gmw.cn/2026-07/07/content_1304522666.htm)
+
+<a id="s89"></a>**S89** 中国疾控中心，国家免疫规划疫苗请及时给孩子接种，新华网，2026 年 12 月 7 日。只读摘录。
+[链接](https://www.news.cn/health/20261207/60d5d915594f4703afbfebcdb74599f0/c.html)
+
+<a id="s90"></a>**S90** 妙佑医疗国际（Mayo Clinic），胆道闭锁，中文版。只读摘录。
+[链接](https://www.mayoclinic.org/zh-hans/diseases-conditions/biliary-atresia/symptoms-causes/syc-20591855?p=1)
+
+<a id="s91"></a>**S91** 台湾地区卫生福利主管部门，婴儿大便颜色与胆道闭锁。只读摘录。
+[链接](https://mohw.gov.tw/cp-2704-42771-1.html)
+
+<a id="s92"></a>**S92** 澳大利亚新南威尔士州 Hunter New England 儿童健康，新生儿黄疸，中文版。只读摘录。
+[PDF](https://www.hnekidshealth.nsw.gov.au/__data/assets/pdf_file/0004/420844/Jaundice_in_newborn_babies_Mandarin_-_Simplified.pdf)
+
 ## 上海办事与政策
 
 <a id="s14"></a>**S14** 上海“一网通办”，孕产妇健康手册。只读摘录。
@@ -219,3 +285,12 @@
 
 <a id="s70"></a>**S70** 上海生育保险待遇“免申即享”，中国社会保障学会网站，2025 年 3 月。只读摘录。
 [链接](https://www.caoss.org.cn/news/html?id=15391)
+
+<a id="s93"></a>**S93** 2026 年上海月嫂价格，新浪自媒体，2026 年 10 月。只读摘录；不是官方数据，仅供估算。
+[链接](https://k.sina.cn/article_7879995995_1d5af325b06801psf2.html)
+
+<a id="s94"></a>**S94** 2026 年一线城市月子中心价格，微博自媒体，2026 年 11 月。只读摘录；不是官方数据，仅供估算。
+[链接](https://weibo.com/2/detail/comos:nixymre7421550)
+
+<a id="s95"></a>**S95** 澎湃新闻，上海生育“无自付”新政落地，2026 年 10 月 2 日。只读摘录；账单是一位产妇的个例。
+[链接](https://m.thepaper.cn/detail/34191974)

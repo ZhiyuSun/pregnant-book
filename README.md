@@ -28,13 +28,15 @@
 
 ## 按阶段看
 
-| 阶段 | 孕周 | 内容 | 完成度 |
-|---|---|---|---|
-| [孕早期](docs/early/README.md) | 13 周 + 6 天以前 | 逐周要做的事、孕吐、饮食、用药、看报告、出血腹痛 | 详细版 |
-| [孕中期](docs/middle/README.md) | 14 周到 27 周 + 6 天 | 筛查选择、大排畸、糖耐、胎动 | 概览版 |
-| [孕晚期](docs/late/README.md) | 28 周以后 | 数胎动、待产包、何时去医院 | 概览版 |
-| [分娩](docs/birth/README.md) | 临产到出院 | 产程、镇痛、陪产、新生儿手续 | 概览版 |
-| [产后](docs/postpartum/README.md) | 产后 42 天内为主 | 妈妈恢复、情绪、新生儿照护 | 概览版 |
+| 阶段 | 孕周 | 章节 |
+|---|---|---|
+| [孕早期](docs/early/README.md) | 13 周 + 6 天以前 | 逐周要做的事、[孕吐](docs/early/nausea.md)、[该吃什么](docs/early/eat.md)、[不能吃什么](docs/early/avoid.md)、[用药](docs/early/medicine-vaccine.md)、[看报告](docs/early/reports.md)、[出血腹痛](docs/early/bleeding.md) |
+| [孕中期](docs/middle/README.md) | 14 周到 27 周 + 6 天 | [大排畸](docs/middle/scan.md)、[妊娠期糖尿病](docs/middle/gdm.md)、[运动和常见不适](docs/middle/body.md)、[月嫂和月子中心](docs/middle/care-plan.md) |
+| [孕晚期](docs/late/README.md) | 28 周以后 | 数胎动、什么时候去医院、[待产包](docs/late/bag.md)、[常见问题](docs/late/problems.md) |
+| [分娩](docs/birth/README.md) | 临产到出院 | 产程和陪产、[镇痛](docs/birth/pain.md)、[剖宫产](docs/birth/csection.md) |
+| [产后](docs/postpartum/README.md) | 生完到返岗 | 妈妈的恢复、[喂养](docs/postpartum/feeding.md)、[新生儿照护](docs/postpartum/newborn.md)、[疫苗和体检](docs/postpartum/vaccines.md)、[返岗](docs/postpartum/back-to-work.md) |
+
+双胎、高龄、甲状腺问题、剖宫产史、试管婴儿等，另看 [特殊情况速查](docs/special.md)。
 
 ## 按问题查
 
