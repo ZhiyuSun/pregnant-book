@@ -1,6 +1,6 @@
 # 来源
 
-查阅日期：S1 到 S46 为 2026 年 12 月 24 日，S47 到 S95 为 2026 年 12 月 25 日至 26 日（北京时间）。
+查阅日期：S1 到 S46 为 2026 年 12 月 24 日，S47 到 S117 为 2026 年 12 月 25 日至 26 日（北京时间）。
 
 **核对程度**
 - **读过页面**：打开过页面或文件，内容由工具提取，相关数字据此整理。重要用途仍建议自己点开原文
@@ -44,8 +44,9 @@
 <a id="s12"></a>**S12** 孕妈如何科学用药，光明网，2026 年 12 月 16 日。只读摘录。
 [链接](https://m.gmw.cn/2026-12/16/content_1304595523.htm)
 
-<a id="s13"></a>**S13** 孕期增重标准（WS/T 801—2022），上海市健康促进中心，光明网转载，2026 年 12 月 9 日。只读摘录。
+<a id="s13"></a>**S13** 孕期增重标准（WS/T 801—2022），上海市健康促进中心，光明网转载，2026 年 12 月 9 日。只读摘录；孕早期增重和各档数字，已对照标准的英文版。
 [链接](https://m.gmw.cn/2026-12/09/content_1304593547.htm)
+[标准英文版 PDF](https://www.besjournal.com/fileSWYXYHJKX/journal/article/swyxyhjkx/2022/10/PDF/Standard.pdf)
 
 <a id="s24"></a>**S24** 产前检查，好大夫在线。只读摘录。
 [链接](https://www.haodf.com/citiao/jiancha-chanqianjiancha/jieshao.html)
@@ -164,7 +165,7 @@
 <a id="s80"></a>**S80** NHS，Gestational diabetes: Treatment。读过页面。
 [链接](https://www.nhs.uk/conditions/gestational-diabetes/treatment/)
 
-<a id="s81"></a>**S81** 国家卫生行业标准《妊娠期糖尿病患者膳食指导》，WS/T 601—2018。只读摘录。
+<a id="s81"></a>**S81** 国家卫生行业标准《妊娠期糖尿病患者膳食指导》，WS/T 601—2018。读过页面。
 [PDF](https://www.nhc.gov.cn/wjw/yingyang/201805/aa6da5f40b1947cc975e30327551fae9/files/1739783529477_71826.pdf)
 
 <a id="s82"></a>**S82** 医学营养治疗在妊娠期糖尿病中的临床应用，2020 年综述。只读摘录。
@@ -199,6 +200,60 @@
 
 <a id="s92"></a>**S92** 澳大利亚新南威尔士州 Hunter New England 儿童健康，新生儿黄疸，中文版。只读摘录。
 [PDF](https://www.hnekidshealth.nsw.gov.au/__data/assets/pdf_file/0004/420844/Jaundice_in_newborn_babies_Mandarin_-_Simplified.pdf)
+
+<a id="s97"></a>**S97** 国家疾控局等，《国家免疫规划疫苗儿童免疫程序及说明（2026 年版）》原文。只读摘录；已对照程序表。
+[PDF](https://www.ndcpa.gov.cn/jbkzzx/c100014/2073005020766703616/BXZA3kH5.pdf)
+
+<a id="s98"></a>**S98** 美国疾控中心（CDC），母乳的存放和处理，英文。只读摘录。
+[链接](https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html)
+
+<a id="s99"></a>**S99** 香港医院管理局威尔斯亲王医院，怎样知道宝宝吃够奶。只读摘录。
+[链接](https://www3.ha.org.hk/pwh/babycare/education/enoughmilk.asp)
+
+<a id="s100"></a>**S100** 加拿大安大略助产士协会，新生儿的正常表现，中文版，2017 年。只读摘录。
+[PDF](https://www.ontariomidwives.ca/sites/default/files/2017-06/Normal-newborn-behaviour-Chinese.pdf)
+
+<a id="s101"></a>**S101** 国家卫生计生委，《国家基本公共卫生服务规范（第三版）》，2017 年。只读摘录；已对照儿童健康管理部分。
+[PDF](https://www.nhc.gov.cn/ewebeditor/uploadfile/2017/04/20170417104506514.pdf)
+
+<a id="s102"></a>**S102** 团体标准《椎管内分娩镇痛实施规范》，T/CI 612—2024，2024 年 11 月 25 日。只读摘录。
+[PDF](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTM3Nzcw)
+
+<a id="s103"></a>**S103** 新华网，国家卫生健康委推进分娩镇痛服务，2025 年 6 月 5 日。只读摘录。
+[链接](https://www.news.cn/politics/20250605/32c19302240842a2a80c8835e05769df/c.html)
+
+<a id="s104"></a>**S104** 美国出生缺陷基金会（March of Dimes），产后隔多久再怀孕，中文版。只读摘录。
+[链接](https://www.marchofdimes.org/zh/find-support/topics/planning-baby/how-long-should-you-wait-getting-pregnant-again)
+
+<a id="s105"></a>**S105** 妙佑医疗国际（Mayo Clinic），剖宫产后阴道分娩，中文版。只读摘录。
+[链接](https://www.mayoclinic.org/zh-hans/healthy-lifestyle/labor-and-delivery/in-depth/vbac/art-20044869)
+
+<a id="s106"></a>**S106** 剖宫产后再次妊娠间隔的综述，《临床医学进展》，2021 年。只读摘录。
+[链接](https://doi.org/10.12677/ACM.2021.113144)
+
+<a id="s107"></a>**S107** 中国东方航空，孕妇旅客乘机须知。只读摘录；规定会变，买票前再查。
+[链接](https://www.ceair.com/global/static/Announcement/TravelTips/SpecialPassengerServiceNotice/Pregnantpassenger/)
+
+<a id="s108"></a>**S108** 中国南方航空，孕妇旅客乘机须知。只读摘录；规定会变，买票前再查。
+[链接](https://www.csair.com/au/zh/tourguide/before_ready/special/gravida/)
+
+<a id="s109"></a>**S109** 国际妇产科超声学会（ISUOG）患者信息：肾盂扩张，中文版。只读摘录。
+[PDF](https://www.isuog.org/asset/C4EFC9D7-3BCA-49C3-90DAA2833FF37F44)
+
+<a id="s110"></a>**S110** 美国母胎医学会（SMFM），第 57 号咨询意见：孤立软指标的评估和处理，英文。只读摘录。
+[链接](https://publications.smfm.org/publications/394-society-for-maternal-fetal-medicine-consult-series-57/)
+
+<a id="s111"></a>**S111** 国际妇产科超声学会（ISUOG）患者信息：胎盘低置和前置胎盘，中文版。只读摘录。
+[PDF](https://isuog.org/asset/019B1F78-CF95-42D7-A1DE4894BA20E072)
+
+<a id="s112"></a>**S112** 段涛医生，胎盘低置怎么办，健康界转载，2020 年 7 月。只读摘录；医生个人科普。
+[链接](https://www.cn-healthcare.com/articlewm/20200727/content-1133389.html)
+
+<a id="s113"></a>**S113** 妙佑医疗国际（Mayo Clinic），卵巢囊肿，中文版。只读摘录。
+[链接](https://www.mayoclinic.org/zh-hans/diseases-conditions/ovarian-cysts/diagnosis-treatment/drc-20353411)
+
+<a id="s117"></a>**S117** 妊娠期和妊娠期糖尿病的碳水底线，2021 年综述，英文；转述美国医学研究所（IOM）的建议。只读摘录。
+[链接](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8398846/)
 
 ## 上海办事与政策
 
@@ -280,9 +335,6 @@
 <a id="s68"></a>**S68** 上海市政府网站，育儿补贴申领提醒，2026 年 12 月 1 日。只读摘录。
 [链接](https://www.shanghai.gov.cn/nw17239/20261201/fbb45c69690c47c8bd5731ecde470343.html)
 
-<a id="s69"></a>**S69** 上海 42 项产检服务包的介绍，网易号，2026 年 9 月。只读摘录；不是官方信息。
-[链接](https://www.163.com/dy/article/L6AKP4000514EGPO.html)
-
 <a id="s70"></a>**S70** 上海生育保险待遇“免申即享”，中国社会保障学会网站，2025 年 3 月。只读摘录。
 [链接](https://www.caoss.org.cn/news/html?id=15391)
 
@@ -294,3 +346,16 @@
 
 <a id="s95"></a>**S95** 澎湃新闻，上海生育“无自付”新政落地，2026 年 10 月 2 日。只读摘录；账单是一位产妇的个例。
 [链接](https://m.thepaper.cn/detail/34191974)
+
+<a id="s96"></a>**S96** 国务院，《女职工劳动保护特别规定》，国务院令第 619 号，2012 年。只读摘录；已对照相关条文。
+[链接](https://www.gov.cn/zwgk/2012-05/07/content_2131567.htm)
+
+<a id="s114"></a>**S114** 《上海市城乡居民基本医疗保险办法实施细则》，沪医保规〔2025〕12 号，2026 年 1 月 1 日到 2030 年 12 月 31 日有效。只读摘录。
+[链接](https://ybj.sh.gov.cn/qtwj/20260104/b34a4573b2df4032bbdc9a97876b3d99.html)
+
+<a id="s115"></a>**S115** 上海市医疗保障局等，生育医疗费用保障的通知和 42 项清单，沪医保规〔2026〕8 号，2026 年 10 月 1 日到 2031 年 9 月 30 日有效。只读摘录；已对照清单附件。
+[通知](https://ybj.sh.gov.cn/gfxwj/20260908/61adb44f0c7e4a2fbbb0d20d4fedbb25.html)
+[清单 PDF](https://www.shanghai.gov.cn/cmsres/45/451803024b304355ba1adbd64ed6e341/43ef898e0c7c6c43d641c1bd5e54da9e.pdf)
+
+<a id="s116"></a>**S116** 上海市政府网站，生育医疗费用“无自付”说明，2026 年 9 月 14 日。只读摘录。
+[链接](https://www.shanghai.gov.cn/nw17239/20260914/884caea6677f4fc4b0cc46840fc013cb.html)
