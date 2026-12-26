@@ -35,6 +35,7 @@ GROUPS = [
         ("docs/early/avoid.md", "哪些不能吃"),
         ("docs/early/daily-life.md", "日常生活注意事项"),
         ("docs/early/medicine-vaccine.md", "用药与疫苗"),
+        ("docs/early/reports.md", "报告怎么看"),
         ("docs/early/bleeding.md", "出血、腹痛和“保胎”"),
         ("docs/early/discomforts.md", "其他不适与情绪"),
     ]),
@@ -47,6 +48,7 @@ GROUPS = [
     ("全程通用", [
         ("docs/start/danger-signs.md", "危险信号"),
         ("docs/checkups.md", "产检全表"),
+        ("docs/screening.md", "染色体筛查怎么选"),
         ("docs/dad/README.md", "准爸爸手册"),
         ("docs/start/weeks.md", "孕周怎么算"),
     ]),
@@ -81,10 +83,10 @@ FONT = ROOT / "tools/fonts/LXGWMarkerGothic.woff2"
 LATER = [
     dict(**{"from": 14, "to": 17}, todo="问医生补钙用量；中期唐筛最好在 16 到 18 周做，无创 DNA 在 22 周 + 6 天前做；去约大排畸",
          dad="报孕妇学校；商量产后谁来照顾", feel="孕吐多半缓解，精力恢复",
-         links=[("孕中期", "middle-README"), ("筛查有什么区别", "checkups")]),
-    dict(**{"from": 18, "to": 19}, todo="还没做中期唐筛的，最晚在满 20 周时做；确认大排畸已约好",
+         links=[("孕中期", "middle-README"), ("染色体筛查怎么选", "screening")]),
+    dict(**{"from": 18, "to": 19}, todo="还没做中期唐筛的，尽量在满 20 周前做；确认大排畸已约好",
          dad="留出陪做大排畸的时间", feel="可能第一次感到胎动，也有人要到 24 周",
-         links=[("孕中期", "middle-README"), ("产检全表", "checkups")]),
+         links=[("孕中期", "middle-README"), ("染色体筛查怎么选", "screening")]),
     dict(**{"from": 20, "to": 23}, todo="做大排畸，满 24 周前完成；留意头痛、眼花、突然浮肿",
          dad="陪做大排畸；看月嫂或月子中心", feel="胎动越来越明显",
          links=[("孕中期", "middle-README"), ("危险信号", "start-danger-signs")]),
@@ -116,12 +118,13 @@ LATER = [
 EARLY_LINKS = {
     4: [("该吃什么", "early-eat"), ("用药与疫苗", "early-medicine-vaccine")],
     5: [("公立还是私立", "shanghai-choose-hospital"), ("日常注意事项", "early-daily-life")],
+    6: [("报告怎么看", "early-reports"), ("孕吐怎么办", "early-nausea")],
     8: [("建小卡和大卡", "shanghai-register"), ("孕吐怎么办", "early-nausea")],
-    9: [("孕吐怎么办", "early-nausea"), ("首次产检提问清单", "templates-questions-first-visit")],
+    9: [("报告怎么看", "early-reports"), ("首次产检提问清单", "templates-questions-first-visit")],
     10: [("公立还是私立", "shanghai-choose-hospital"), ("建小卡和大卡", "shanghai-register")],
-    11: [("产检全表", "checkups")],
-    12: [("筛查有什么区别", "checkups")],
-    13: [("产检全表", "checkups"), ("孕中期", "middle-README")],
+    11: [("染色体筛查怎么选", "screening"), ("产检全表", "checkups")],
+    12: [("染色体筛查怎么选", "screening")],
+    13: [("染色体筛查怎么选", "screening"), ("孕中期", "middle-README")],
 }
 
 md = MarkdownIt("commonmark", {"html": True, "breaks": True}).enable("table")
@@ -141,7 +144,7 @@ def preprocess(path, text):
     if path.endswith("weeks.md"):
         text = re.sub(
             r"## 自动算出每个检查的日期\n.*",
-            "## 自动算出每个检查的日期\n\n在[首页的软尺](#home)里填入末次月经第一天，"
+            "## 自动算出每个检查的日期\n\n在[首页](#home)填入末次月经第一天，"
             "就能看到每项检查对应的日期。日期只存在你的浏览器里，不会上传。\n",
             text, flags=re.S)
     text = re.sub(r"\n## 接着读\n.*", "\n", text, flags=re.S)

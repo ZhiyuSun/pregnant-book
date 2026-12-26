@@ -51,6 +51,8 @@
 - [哪些不能吃](avoid.md)
 - [日常生活注意事项](daily-life.md)
 - [用药与疫苗](medicine-vaccine.md)
+- [报告怎么看：B 超单和抽血单](reports.md)
 - [出血、腹痛和“保胎”](bleeding.md)
 - [其他常见不适与情绪](discomforts.md)
+- [染色体筛查怎么选](../screening.md)
 - [产检全表](../checkups.md)

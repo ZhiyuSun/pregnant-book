@@ -1,6 +1,6 @@
 # 来源
 
-查阅日期：2026 年 12 月 24 日（北京时间）。
+查阅日期：S1 到 S46 为 2026 年 12 月 24 日，S47 到 S70 为 2026 年 12 月 25 日至 26 日（北京时间）。
 
 **核对程度**
 - **读过页面**：打开过页面或文件，内容由工具提取，相关数字据此整理。重要用途仍建议自己点开原文
@@ -32,8 +32,8 @@
 <a id="s8"></a>**S8** NHS，Ectopic pregnancy。读过页面。
 [链接](https://www.nhs.uk/conditions/ectopic-pregnancy/)
 
-<a id="s9"></a>**S9** NICE NG126，Ectopic pregnancy and miscarriage（2021 年更新黄体酮建议）。只读摘录。
-[链接](https://www.nice.org.uk/guidance/ng126/chapter/management-of-miscarriage)
+<a id="s9"></a>**S9** NICE NG126，Ectopic pregnancy and miscarriage（2021 年更新黄体酮建议）。读过“建议”部分中 B 超和 hCG 的条目；黄体酮部分只读摘录。
+[链接](https://www.nice.org.uk/guidance/ng126/chapter/Recommendations)
 
 <a id="s10"></a>**S10** 中国疾病预防控制中心，《中国流感疫苗预防接种技术指南（2026—2027）》。读过页面。
 [PDF](https://www.chinacdc.cn/jkyj/mygh02/jswj2026/202609/P020260902609797521311.pdf)
@@ -98,6 +98,42 @@
 <a id="s42"></a>**S42** 李斯特菌科普，澎湃号，2025 年 4 月 10 日。只读摘录。
 [链接](https://www.thepaper.cn/newsDetail_forward_30611955)
 
+<a id="s47"></a>**S47** 国家卫生健康委，《孕妇外周血胎儿游离 DNA 产前检测知情同意书参考要点》，2025 年 3 月通知的附件 7。读过页面。
+[PDF](https://www.nhc.gov.cn/fys/c100078/202504/ec0bce75c0884b41a2262ef84531ad88/files/1746003755372_54273.pdf)
+
+<a id="s48"></a>**S48** 国家卫生健康委办公厅，《关于进一步加强产前筛查服务管理的通知》，国卫办妇幼发〔2025〕6 号，附件 5（血清学筛查）和附件 6（超声筛查），见国家卫健委公报 2025 年第 4 期。读过页面。
+[PDF](https://www.nhc.gov.cn/bgt/c100271q/202509/063d802acc434c3bb83c856b9c489ef2/files/2025%E5%B9%B4%E5%9B%BD%E5%AE%B6%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E5%A7%94%E5%91%98%E4%BC%9A%E5%85%AC%E6%8A%A5%E7%AC%AC4%E6%9C%9F.pdf)
+
+<a id="s49"></a>**S49** 《孕妇外周血胎儿游离 DNA 产前筛查与诊断技术规范》，国卫办妇幼发〔2016〕45 号，政府网站转载。只读摘录。
+[链接](http://www.ccerdao.gov.cn/zwgk/zdly/shgysy/ylws/202006/t20200624_2369903.html)
+
+<a id="s50"></a>**S50** 美国医学遗传学与基因组学学会（ACMG）无创产前筛查指南中文介绍，中华医学会围产医学分会网站。读过页面。数据来自国外研究。
+[链接](https://cspm.cma.org.cn/index/news?id=3368)
+
+<a id="s51"></a>**S51** NHS，Amniocentesis。读过页面。
+[链接](https://www.nhs.uk/tests-and-treatments/amniocentesis/)
+
+<a id="s52"></a>**S52** 首都医科大学附属北京妇产医院，NT 增厚科普，北京市卫生健康委员会网站，2021 年 3 月 25 日。读过页面。
+[链接](https://wjw.beijing.gov.cn/bmfw_20143/jkzs/jksh/202103/t20210325_2322984.html)
+
+<a id="s53"></a>**S53** 段涛大夫，怀孕多久可以看到胎芽和胎心，澎湃号，引用美国超声医师学会标准。读过页面。
+[链接](https://www.thepaper.cn/newsDetail_forward_15063079)
+
+<a id="s54"></a>**S54** 妊娠 B 超指标，好大夫在线，2016 年。只读摘录。
+[链接](https://www.haodf.com/neirong/wenzhang/4631384438.html)
+
+<a id="s55"></a>**S55** 绍兴市妇幼保健院，孕早期宫腔积液科普。只读摘录。
+[链接](https://www.sxfby.com/home/zyga/detail/8871)
+
+<a id="s56"></a>**S56** 《生命时报》，怀孕后身体指标变化大。只读摘录。
+[链接](https://www.lifetimes.cn/article/4GgnAqkAQPm)
+
+<a id="s57"></a>**S57** 《妊娠和产后甲状腺疾病诊治指南（第 2 版）》，中华内分泌代谢杂志，2019 年。只读摘录。
+[链接](https://cmab.yiigle.com/uploads/guide_html/%E5%A6%8A%E5%A8%A0%E5%92%8C%E4%BA%A7%E5%90%8E%E7%94%B2%E7%8A%B6%E8%85%BA%E7%96%BE%E7%97%85%E8%AF%8A%E6%B2%BB%E6%8C%87%E5%8D%97(%E7%AC%AC2%E7%89%88).html)
+
+<a id="s58"></a>**S58** 哈佛大学医疗机构风险管理组织（CRICO），产科指南 7：孕周与预产期，2026 年版，引用美国妇产科医师学会第 700 号意见。只读摘录。
+[链接](https://www.rmf.harvard.edu/Risk-Prevention-and-Education/Guidelines-and-Algorithms-Catalog-Page/Guidelines-Algorithms/2026/OB-Guideline-Files/Guideline-7-Pregnancy-Dating-Estimated-Date-of-Delivery)
+
 ## 上海办事与政策
 
 <a id="s14"></a>**S14** 上海“一网通办”，孕产妇健康手册。只读摘录。
@@ -118,7 +154,7 @@
 <a id="s19"></a>**S19** 《上海市计划生育奖励与补助若干规定》，界面新闻转载。只读摘录。
 [链接](https://m.jiemian.com/article/8362829.html)
 
-<a id="s20"></a>**S20** 上海市医保局等，沪医保规〔2026〕5 号，生育保险政策。只读摘录。
+<a id="s20"></a>**S20** 上海市医保局等，沪医保规〔2026〕5 号，生育保险政策，2026 年 7 月 1 日到 2027 年 6 月 30 日有效。读过页面。
 [PDF](https://ybj.sh.gov.cn/cmsres/85/858d5c17f16849c5802c4bac2326855a/efed61aac18cc9b3f53f32df1e929455.pdf)
 
 <a id="s21"></a>**S21** 新华社，国家育儿补贴制度实施方案，2025 年 7 月 28 日。只读摘录。
@@ -147,3 +183,39 @@
 
 <a id="s46"></a>**S46** 国际和平妇幼保健院产科信息汇总，搜狐自媒体，2025 年底。只读摘录；不是医院官方信息，仅作价格举例。
 [链接](https://www.sohu.com/a/969248576_122389027)
+
+<a id="s59"></a>**S59** 上海一家公立医院的产检项目和价格整理，搜狐自媒体，2026 年 10 月。只读摘录；不是医院官方信息，仅供估算。
+[链接](https://www.sohu.com/a/1088577479_122389027)
+
+<a id="s60"></a>**S60** 上海市卫生健康委员会，《上海市孕产妇保健工作规范》，沪卫规〔2020〕5 号。读过页面。原定有效期到 2025 年 3 月 31 日；页面列有延长有效期的公告，没有读到公告正文。
+[链接](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=REPORT_NDOC_006357)
+
+<a id="s61"></a>**S61** 外地户籍孕妈建小卡的地点和材料，搜狐自媒体，2023 年。读过页面；不是官方信息，要打电话确认。
+[链接](https://www.sohu.com/a/673313768_121617022)
+
+<a id="s62"></a>**S62** 上海市医疗保障局，10 月 1 日起生育医疗费用个人“无自付”，2026 年 9 月。读过页面；服务包里的主要项目另见多家媒体对发布会的报道。
+[链接](https://ybj.sh.gov.cn/ybdt/20260910/b580eb25df6e4c1f833df4a713652ffb.html)
+
+<a id="s63"></a>**S63** 《劳动报》，生育服务包 42 项的分类，2026 年 10 月 19 日。读过页面；没有列出具体项目名称。
+[链接](https://www.51ldb.com/shsldb/wq/content/01a152d8e04ac001000066d533acd97d.html)
+
+<a id="s64"></a>**S64** 上海生育津贴与育儿补贴有什么不同，澎湃新闻政务号，2025 年。读过页面。
+[链接](https://www.thepaper.cn/newsDetail_forward_31995015)
+
+<a id="s65"></a>**S65** 上海市医疗保障局，2027 年城乡居民医保政策解读，2026 年 12 月 3 日。读过页面。
+[链接](https://ybj.sh.gov.cn/zcjd/20261203/c73a4601528d4880be1180e15089e6ea.html)
+
+<a id="s66"></a>**S66** 上海居民医保参保材料，上海本地宝。只读摘录；不是官方信息。
+[链接](https://sh.bendibao.com/zffw/201615/152484.shtm)
+
+<a id="s67"></a>**S67** 国务院，《关于提高个人所得税有关专项附加扣除标准的通知》，国发〔2023〕13 号。只读摘录。
+[链接](https://www.gov.cn/zhengce/content/202308/content_6901206.htm)
+
+<a id="s68"></a>**S68** 上海市政府网站，育儿补贴申领提醒，2026 年 12 月 1 日。只读摘录。
+[链接](https://www.shanghai.gov.cn/nw17239/20261201/fbb45c69690c47c8bd5731ecde470343.html)
+
+<a id="s69"></a>**S69** 上海 42 项产检服务包的介绍，网易号，2026 年 9 月。只读摘录；不是官方信息。
+[链接](https://www.163.com/dy/article/L6AKP4000514EGPO.html)
+
+<a id="s70"></a>**S70** 上海生育保险待遇“免申即享”，中国社会保障学会网站，2025 年 3 月。只读摘录。
+[链接](https://www.caoss.org.cn/news/html?id=15391)
